@@ -22,7 +22,7 @@ This project is a Python-based video processing and object detection application
 1. Clone the repository to your local machine.
 
 ```bash
-git clone https://github.com/your-username/video-object-detection-app.git
+git clone https://github.com/srihari-sirisipalli/video-object-detection-app.git
 cd video-object-detection-app
 ```
 
@@ -41,13 +41,13 @@ pip install -r requirements.txt
      model = hub.load("https://www.kaggle.com/models/tensorflow/ssd-mobilenet-v2/frameworks/TensorFlow2/variations/ssd-mobilenet-v2/versions/1")
      ```
 
-4. Download the class names file.
+4. Set the class names file path.
 
-   - Open `__main__` section in `app.py`.
-   - Update the class names file path in the following line:
+   - The repository includes `coco-labels-2014_2017.txt`.
+   - Open the `__main__` section in `app.py` and set `class_names_path` to the location of this file on your machine. The path committed in `app.py` is a local path from the original development machine and will not work elsewhere.
 
      ```python
-     class_names_path = r'E:/SriHari/Lauretta_Assignment/coco-labels-2014_2017.txt'
+     class_names_path = r'path/to/coco-labels-2014_2017.txt'
      ```
 
 5. Run the application.
